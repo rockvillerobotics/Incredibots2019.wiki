@@ -1,6 +1,4 @@
-![Rockville Robotics  - The Incredibots](https://user-images.githubusercontent.com/30140104/60309946-68554c80-991e-11e9-98bc-f1d9bccd5263.png =250x250)
-
-<img src="https://user-images.githubusercontent.com/30140104/60309946-68554c80-991e-11e9-98bc-f1d9bccd5263.png" width="48">
+<img src="https://user-images.githubusercontent.com/30140104/60309946-68554c80-991e-11e9-98bc-f1d9bccd5263.png" width="200">
 
 # Rockville Robotics  - The Incredibots
 ## Team 0333
