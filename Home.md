@@ -10,7 +10,7 @@ This repository was written in Python by Jaxon Lee, Lucas Franke, Tristan Uscang
 
 ## Youtube videos:
 ### A playlist of our regionals run can be found here:
-[![image](https://user-images.githubusercontent.com/32310882/60310251-f847c600-991f-11e9-96d4-b660320f019e.png)](https://www.youtube.com/playlist?list=PLFBMxG1YHu_ez_-1hpF9VHI4stWkStp_v)
+[![image](https://user-images.githubusercontent.com/32310882/60310588-9a1be280-9921-11e9-88d6-211f25f129b6.png)(https://www.youtube.com/playlist?list=PLFBMxG1YHu_ez_-1hpF9VHI4stWkStp_v)
 
 ## Builds:
 ### Roomba build:
