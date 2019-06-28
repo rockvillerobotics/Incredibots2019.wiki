@@ -3,7 +3,7 @@
 # Rockville Robotics  - The Incredibots
 **Team 0333**
 
-[Our code can be found here](https://github.com/RockvilleRobotics/Incredibots2019/tree/main)
+[Our code can be found here](https://github.com/RockvilleRobotics/Incredibots2019/tree/main).
 
 We are a high school team from the Greater DC region. We got Third Place Overall in the Greater DC Regionals in 2019.
 
