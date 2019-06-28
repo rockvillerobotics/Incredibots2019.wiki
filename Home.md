@@ -10,7 +10,7 @@ This repository was written in Python by Jaxon Lee, Lucas Franke, Tristan Uscang
 
 ## Youtube videos:
 ### A playlist of our regionals run can be found here:
-[![image](https://user-images.githubusercontent.com/32310882/60310616-bddf2880-9921-11e9-9e77-8f0c854e1d0e.png)
+[![image](https://user-images.githubusercontent.com/32310882/60310616-bddf2880-9921-11e9-9e77-8f0c854e1d0e.png)]
 (https://www.youtube.com/playlist?list=PLFBMxG1YHu_ez_-1hpF9VHI4stWkStp_v)
 
 ## Builds:
