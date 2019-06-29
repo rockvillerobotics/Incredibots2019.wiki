@@ -17,6 +17,9 @@ This repository was written in Python by Jaxon Lee, Lucas Franke, Tristan Uscang
 ### A playlist of our regionals run can be found here:
 [![Regionals run playlist](https://user-images.githubusercontent.com/32310882/60310616-bddf2880-9921-11e9-9e77-8f0c854e1d0e.png)](https://www.youtube.com/playlist?list=PLFBMxG1YHu_ez_-1hpF9VHI4stWkStp_v)
 
+## Our Instagram account:
+<div id="pixlee_container"></div><script type="text/javascript">window.PixleeAsyncInit = function() {Pixlee.init({apiKey:'pAv747JwdPSgdHWWHIfV'});Pixlee.addSimpleWidget({widgetId:'19490'});};</script><script src="//instafeed.assets.pixlee.com/assets/pixlee_widget_1_0_0.js"></script>
+
 ## Builds:
 ### Roomba build:
 ![Roomba_closeup_picture](https://user-images.githubusercontent.com/30140104/58767895-ea409880-855f-11e9-825f-1962d7ce37a7.jpg)
