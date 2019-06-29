@@ -2,6 +2,8 @@
 
 <img src="https://image.flaticon.com/icons/png/512/87/87390.png" width="10">
 
+![Instagram logo](https://image.flaticon.com/icons/png/512/87/87390.png)
+
 # Rockville Robotics  - The Incredibots
 **Team 0333**
 
