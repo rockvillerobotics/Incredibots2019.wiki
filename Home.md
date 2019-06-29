@@ -2,7 +2,9 @@
 
 # Rockville Robotics  - The Incredibots
 **Team 0333**
-[<img src="https://image.flaticon.com/icons/png/512/87/87390.png" width="50">](https://www.instagram.com/incredibots0333/)
+
+
+[<img src="https://image.flaticon.com/icons/png/512/87/87390.png" width="40">](https://www.instagram.com/incredibots0333/)
 
 We are a high school team from the Greater DC region. We got Third Place Overall in the Greater DC Regionals in 2019.
 
