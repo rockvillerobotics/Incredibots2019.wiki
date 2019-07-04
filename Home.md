@@ -8,7 +8,7 @@
 
 We are a high school team from the Greater DC region. We got Third Place Overall in the Greater DC Regionals in 2019.
 
-### [Our code can be found here](https://github.com/RockvilleRobotics/Incredibots2019/tree/master).
+## [Our code can be found here](https://github.com/RockvilleRobotics/Incredibots2019/tree/master).
 
 ## Authors:
 This repository was written in Python by Jaxon Lee, Lucas Franke, Tristan Uscanga, James Espericueta, Jawad Hanif, Emmet Gelfand, Xavier Yeater, Oliver Villegas, Mortimer Shiflett, and Jesse Abinsay.
