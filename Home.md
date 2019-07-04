@@ -24,7 +24,7 @@ This repository was written in Python by Jaxon Lee, Lucas Franke, Tristan Uscang
 ### Legobot build:
 ![Legobot_closeup_picture](https://user-images.githubusercontent.com/32310882/59873673-83e2b500-936a-11e9-8dfb-2d58a24597fa.jpg)
 
-### Artist 
+### Artist Credits:
 Our logo was designed by Theo Pauwels. Check out more of his cool designs [here](https://shop.spreadshirt.com/Rockville-Merch/).
 
 [<img src="https://user-images.githubusercontent.com/30140104/60640251-3d726900-9df4-11e9-9439-dfdf5f983b0a.png" width="300">](https://shop.spreadshirt.com/Rockville-Merch/)
