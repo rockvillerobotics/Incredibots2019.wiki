@@ -26,3 +26,4 @@ This repository was written in Python by Jaxon Lee, Lucas Franke, Tristan Uscang
 
 ### Artist Credits:
 Our logo was designed by Theo Pauwels. Check out more of his cool designs [here](https://shop.spreadshirt.com/Rockville-Merch/).
+![More of Theo's Sweet Designs](https://shop.spreadshirt.com/Rockville-Merch/)
