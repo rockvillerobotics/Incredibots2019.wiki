@@ -1,6 +1,7 @@
 ## Here, you will find some of our other YouTube playlists.
 
 ### 2019 GCER Vlogs, run by Ashlyn Casp:
+[[No Image Available]](https://www.youtube.com/channel/UCYa6onFUShS_wLuhEqmiDEg)
 
 
 ### 2018 GCER Runs:
