@@ -31,4 +31,4 @@ Our logo was designed by Theo Pauwels. Check out more of his cool designs [here]
 [<img src="https://user-images.githubusercontent.com/30140104/60640251-3d726900-9df4-11e9-9439-dfdf5f983b0a.png" width="250">](https://shop.spreadshirt.com/Rockville-Merch/)
 
 ## Other Videos
-You can find them [here](../Other-Videos)
+You can find them [here](../wiki/Other-Videos)
