@@ -12,7 +12,7 @@ We push to this GitHub repository very frequently. We utilize [Travis CI](https:
 We are a high school team from the Greater DC region. We got Third Place Overall in the Greater DC Regionals in 2019.
 
 ## Authors
-This repository was written in Python 2 by Jaxon Lee, Lucas F., Tristan U., James Espericueta, Jawad Hanif, Emmet G., Xavier Y., Oliver V., Mortimer S., Michael M., and Jesse A.
+This repository was written in Python 2 by Jaxon Lee, Lucas F., Tristan U., James Espericueta, Jawad Hanif, Emmet G., Xavier Y., Oliver V., Mortimer S., Michael M., and Jesse Abinsay.
 
 ## YouTube videos
 ### A playlist of our regionals run can be found here:
