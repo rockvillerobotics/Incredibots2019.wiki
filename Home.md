@@ -20,10 +20,10 @@ This repository was written in Python 2 by Jaxon Lee, Lucas F., Tristan U., Jame
 
 ## Builds
 ### Roomba build
-![Roomba_closeup_picture](https://user-images.githubusercontent.com/30140104/58767895-ea409880-855f-11e9-825f-1962d7ce37a7.jpg)
+![Roomba_closeup_picture](https://user-images.githubusercontent.com/32310846/61179029-36074880-a5c8-11e9-9b17-c6aa79bcfa4f.jpg)
 
 ### Legobot build
-![Legobot_closeup_picture](https://user-images.githubusercontent.com/32310882/59873673-83e2b500-936a-11e9-8dfb-2d58a24597fa.jpg)
+![Legobot_closeup_picture](https://user-images.githubusercontent.com/32310846/61179061-cd6c9b80-a5c8-11e9-8e9a-ba66fc868bf6.jpg)
 
 ### Artist Credits
 Our logo was designed by Theo Pauwels. Check out more of his cool designs [here](https://shop.spreadshirt.com/Rockville-Merch/).
