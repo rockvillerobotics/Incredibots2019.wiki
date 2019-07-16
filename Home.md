@@ -18,6 +18,10 @@ This repository was written in Python 2 by Jaxon Lee, Lucas F., Tristan U., Jame
 ### A playlist of our regionals run can be found here:
 [![Regionals run playlist](https://user-images.githubusercontent.com/32310882/60310616-bddf2880-9921-11e9-9e77-8f0c854e1d0e.png)](https://www.youtube.com/playlist?list=PLFBMxG1YHu_ez_-1hpF9VHI4stWkStp_v)
 
+## Robots
+![Robots Together](https://user-images.githubusercontent.com/32310846/61262115-1c920800-a752-11e9-9166-1ca1b6bb837c.jpg)
+
+
 ## Builds
 ### Legobot build
 ![GCER 2019 Legobot](https://user-images.githubusercontent.com/32310846/61261313-76dd9980-a74f-11e9-84e1-e7bb3d71a278.jpg)
