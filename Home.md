@@ -15,12 +15,11 @@ We are a public high school team from Rockville, Maryland in the Greater DC regi
 This repository was written in Python 2 by Jaxon Lee, Lucas F., Tristan U., James Espericueta, Jawad Hanif, Emmet G., Xavier Y., Oliver V., Mortimer S., Michael M., and Jesse Abinsay.
 
 ## YouTube videos
-### A playlist of our regionals run can be found here:
-[![Regionals run playlist](https://user-images.githubusercontent.com/32310882/60310616-bddf2880-9921-11e9-9e77-8f0c854e1d0e.png)](https://www.youtube.com/playlist?list=PLFBMxG1YHu_ez_-1hpF9VHI4stWkStp_v)
+### A playlist of our GCER run can be found here:
+[![GCER run playlist](https://user-images.githubusercontent.com/32310846/61647618-ba6a6300-ac7b-11e9-92e3-5b0b56fc8f6d.jpg)](https://www.youtube.com/playlist?list=PLHr7k6PYIhe8yl8XwFye5FfPcTaZi4kAM)
 
 ## Robots
 [![Robots Together](https://user-images.githubusercontent.com/32310846/61262115-1c920800-a752-11e9-9166-1ca1b6bb837c.jpg)](https://github.com/rockvillerobotics/Incredibots2019)
-
 
 ## Builds
 ### Legobot build
